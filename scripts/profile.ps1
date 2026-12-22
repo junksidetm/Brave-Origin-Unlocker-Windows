@@ -545,7 +545,7 @@ function Invoke-BraveOriginUninstall {
 # --- Entry Point ---
 Write-Host ""
 Write-Host "  Brave Origin Profile for Windows" -ForegroundColor Cyan
-Write-Host "  https://github.com/junksidetm/Brave-Origin-Unlocker-Windows" -ForegroundColor DarkGray
+Write-Host "  https://github.com/mrdarksidetm/Brave-Origin-Unlocker-Windows" -ForegroundColor DarkGray
 Write-Host ""
 
 if ($Uninstall) {

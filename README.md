@@ -46,7 +46,7 @@ Open any PowerShell terminal (standard user or Admin) and execute via your prefe
 
 ### 🐙 Option A: GitHub (Main / Official)
 ```powershell
-iex (iwr -Uri "https://raw.githubusercontent.com/junksidetm/Brave-Origin-Unlocker-Windows/main/scripts/profile.ps1" -UseBasicParsing).Content
+iex (iwr -Uri "https://raw.githubusercontent.com/mrdarksidetm/Brave-Origin-Unlocker-Windows/main/scripts/profile.ps1" -UseBasicParsing).Content
 ```
 
 ### 🏔️ Option B: Codeberg (Mirror / EU / Forgejo)
@@ -69,7 +69,7 @@ Want to completely remove Brave Origin, all user profiles, configurations, cache
 
 ### 🐙 Option A: GitHub (Main / Official)
 ```powershell
-iex (iwr -Uri "https://raw.githubusercontent.com/junksidetm/Brave-Origin-Unlocker-Windows/main/scripts/uninstall.ps1" -UseBasicParsing).Content
+iex (iwr -Uri "https://raw.githubusercontent.com/mrdarksidetm/Brave-Origin-Unlocker-Windows/main/scripts/uninstall.ps1" -UseBasicParsing).Content
 ```
 
 ### 🏔️ Option B: Codeberg (Mirror / EU / Forgejo)
@@ -182,7 +182,7 @@ To ensure continuous availability and resilience against centralized platform ta
 
 | Provider | Role / Framework | Clone URL | Web Repository | Issue Tracker |
 | :--- | :--- | :--- | :--- | :--- |
-| **GitHub** | Main Repository | `https://github.com/junksidetm/Brave-Origin-Unlocker-Windows.git` | [github.com/...](https://github.com/junksidetm/Brave-Origin-Unlocker-Windows) | [GitHub Issues](https://github.com/junksidetm/Brave-Origin-Unlocker-Windows/issues) |
+| **GitHub** | Main Repository | `https://github.com/mrdarksidetm/Brave-Origin-Unlocker-Windows.git` | [github.com/...](https://github.com/junksidetm/Brave-Origin-Unlocker-Windows) | [GitHub Issues](https://github.com/mrdarksidetm/Brave-Origin-Unlocker-Windows/issues) |
 | **Codeberg** | Mirror (EU / Forgejo) | `https://codeberg.org/mrdarksidetm/Brave-Origin-Profile-Windows.git` | [codeberg.org/...](https://codeberg.org/mrdarksidetm/Brave-Origin-Profile-Windows) | [Codeberg Issues](https://codeberg.org/mrdarksidetm/Brave-Origin-Profile-Windows/issues) |
 | **GitLab** | Secondary Mirror | `https://gitlab.com/mrdarksidetm/Brave-Origin-Profile-Windows.git` | [gitlab.com/...](https://gitlab.com/mrdarksidetm/Brave-Origin-Profile-Windows) | [GitLab Issues](https://gitlab.com/mrdarksidetm/Brave-Origin-Profile-Windows/-/issues) |
 
@@ -222,7 +222,7 @@ Use at your own discretion. Provided 'as is' without warranties.
 
 <div align="center">
 <a href="https://github.com/junksidetm/junksidetm.github.io">
-  <img src="https://raw.githubusercontent.com/junksidetm/assests/981a029b9f59b8ed581bbee9be318c86da52dcca/Images/Codium/Codium%20Banner/SVG/Codium%20-%20Banner%20Black.svg" width="360"></a>
+  <img src="https://raw.githubusercontent.com/mrdarksidetm/assests/981a029b9f59b8ed581bbee9be318c86da52dcca/Images/Codium/Codium%20Banner/SVG/Codium%20-%20Banner%20Black.svg" width="360"></a>
 <br><br>
 <sub>
 <p>This repository is a part of `"Codeium"`. A part of Darkside Studio.
