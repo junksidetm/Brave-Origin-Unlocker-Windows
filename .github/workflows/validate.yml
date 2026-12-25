@@ -36,7 +36,10 @@ jobs:
         shell: pwsh
         run: |
           Write-Host "Running PSScriptAnalyzer..."
-          $results = Invoke-ScriptAnalyzer -Path ./scripts/profile.ps1, ./scripts/uninstall.ps1 -Severity Error
+          $results = @()
+          foreach ($script in @("./scripts/profile.ps1", "./scripts/uninstall.ps1")) {
+            $results += Invoke-ScriptAnalyzer -Path $script -Severity Error
+          }
           if ($results) {
             $results | Format-Table -AutoSize
             throw "PSScriptAnalyzer found blocking errors."

@@ -317,3 +317,11 @@
   - Native Uninstaller Execution: Discovers and executes `setup.exe --uninstall --force-uninstall --delete-profile` if present, then forcefully wipes application and profile directories.
   - Scheduled Tasks Cleanup: Automatically detects and unregisters any `BraveUpdateTask` or `BraveOriginUpdateTask` scheduled tasks.
 - **Status**: 100% (Completed & Verified)
+
+
+## [2026-12-25 20:33:00 IST] - Fix PSScriptAnalyzer `-Path` Array Bug in GitHub Actions Validation
+- **Action**: Fixed `Invoke-ScriptAnalyzer -Path` failing with `Cannot convert 'System.Object[]' to the type 'System.String'` in `.github/workflows/validate.yml` by iterating over `./scripts/profile.ps1` and `./scripts/uninstall.ps1` individually.
+- **Files Modified**:
+  - `.github/workflows/validate.yml`
+  - `Version.md`
+- **Status**: Fixed & pushed to trigger CI verification.
